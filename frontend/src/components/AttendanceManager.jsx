@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import axios from 'axios';
 import { CalendarCheck, CheckCircle, XCircle } from 'lucide-react';
 
-const API_URL = 'http://127.0.0.1:8000';
+const API_URL = 'https://hrms-backend-9bn3.onrender.com';
 
 export default function AttendanceManager() {
   const [employees, setEmployees] = useState([]);
